@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puddlefoot - British Cozy English Cottage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: "#EFEAE3",
+                        primary: "#7D6E52",
+                        secondary: "#BA9370",
+                        text: "#3B352F",
+                        textSecondary: "#6A6259",
+                        card: "#D3C3AB",
+                        muted: "#F3E6D8",
+                        accent: "#9E9F90"
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Noto Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            background-color: #EFEAE3;
+            color: #3B352F;
+        }
+
+        h1,
+        h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Apply cottage card style */
+        .glass-card {
+            background-color: rgba(211, 195, 171, 0.4);
+            /* #D3C3AB at low opacity for glass feel on light bg */
+            backdrop-filter: blur(8px);
+            border: 1px solid #CFC7BB;
+        }
+    </style>
+</head>
+
+<body class="flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <nav class="border-b border-[#CFC7BB] bg-[#EFEAE3]/95 backdrop-blur sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex h-16 items-center justify-between">
+            <div class="flex items-center gap-8">
+                <a href="#" class="font-serif text-2xl font-bold text-primary tracking-tight">Puddlefoot</a>
+                <div class="hidden md:flex gap-6 text-sm font-medium text-textSecondary">
+                    <a href="#" class="hover:text-primary transition-colors">How It Works</a>
+                    <a href="#" class="hover:text-primary transition-colors">Features</a>
+                    <a href="#" class="hover:text-primary transition-colors">Pricing</a>
+                    <a href="#" class="hover:text-primary transition-colors">About</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="#" class="text-sm font-medium hover:text-primary transition-colors">Support Hub</a>
+                <button
+                    class="inline-flex items-center justify-center rounded-lg text-sm font-medium h-9 px-3 border border-[#CFC7BB] bg-[#F3E6D8] hover:bg-[#eaddce] text-text">Contact
+                    Us</button>
+                <button
+                    class="inline-flex items-center justify-center rounded-lg text-sm font-medium h-9 px-3 bg-primary text-white hover:bg-[#6b5d46] shadow-sm">Admin
+                    Login</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <main class="flex-1">
+        <section class="py-20 md:py-32 text-center space-y-8 px-4 bg-gradient-to-b from-[#EFEAE3] to-[#F3E6D8]">
+            <h1 class="text-5xl md:text-7xl font-bold text-primary tracking-tight leading-tight">
+                Support you can<br /><span class="italic text-secondary">lean on.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-textSecondary max-w-2xl mx-auto font-light">
+                Puddlefoot brings warmth, trust, and a cup of tea to your technical troubles.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
+                <button
+                    class="inline-flex items-center justify-center rounded-full text-lg font-medium h-12 px-8 bg-primary text-white hover:bg-[#6b5d46] shadow-md transition-colors">
+                    Visit Support Hub
+                </button>
+                <button
+                    class="inline-flex items-center justify-center rounded-full text-lg font-medium h-12 px-8 bg-white/50 text-text border border-[#CFC7BB] hover:bg-white/80 shadow-sm transition-colors">
+                    See How It Works
+                </button>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="py-20 bg-[#F3E6D8]">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-text mb-4">Why Puddlefoot?</h2>
+                    <p class="text-textSecondary text-lg">We believe in human-first technology.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="rounded-xl border border-[#CFC7BB] bg-[#EFEAE3] shadow-lg p-8 transform hover:-translate-y-1 transition-transform duration-300">
+                        <div class="mb-6 bg-[#D3C3AB]/30 w-16 h-16 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#7D6E52" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                                <path
+                                    d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.18 0l2.5 2.5" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 font-sans">Human Connection</h3>
+                        <p class="text-textSecondary leading-relaxed">Our team treats you like a neighbor, not a ticket
+                            number. Kindness is our currency.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="rounded-xl border border-[#CFC7BB] bg-[#EFEAE3] shadow-lg p-8 transform hover:-translate-y-1 transition-transform duration-300">
+                        <div class="mb-6 bg-[#BA9370]/30 w-16 h-16 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#BA9370" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                                <path d="M5 3v4" />
+                                <path d="M9 3v4" />
+                                <path d="M3 5h4" />
+                                <path d="M3 9h4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 font-sans">Whimsically Smart</h3>
+                        <p class="text-textSecondary leading-relaxed">Powered by advanced AI, but guided by empathy. We
+                            solve problems faster.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div
+                        class="rounded-xl border border-[#CFC7BB] bg-[#EFEAE3] shadow-lg p-8 transform hover:-translate-y-1 transition-transform duration-300">
+                        <div class="mb-6 bg-[#9E9F90]/30 w-16 h-16 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                fill="none" stroke="#7D6E52" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                                <path d="m9 12 2 2 4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 font-sans">Rock-Solid Trust</h3>
+                        <p class="text-textSecondary leading-relaxed">Your data is safe, your questions are private, and
+                            our solutions are verified.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="py-20 bg-primary text-white">
+            <div class="container mx-auto px-4 md:px-6 text-center space-y-8">
+                <h2 class="text-3xl md:text-4xl font-bold font-serif">Ready to find your footing?</h2>
+                <p class="text-lg opacity-90 max-w-xl mx-auto">
+                    Join thousands of others who found clarity and comfort with Puddlefoot.
+                </p>
+                <button
+                    class="inline-flex items-center justify-center rounded-full text-lg font-medium h-12 px-8 bg-secondary text-white hover:bg-[#a67f5d] shadow-md transition-all">
+                    Get in Touch
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#F3E6D8] border-t border-[#CFC7BB] py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h3 class="font-serif font-bold text-xl text-primary mb-4">Puddlefoot</h3>
+                <p class="text-sm text-textSecondary">British-cozy support for your digital life. Trustworthy, warm, and
+                    professional.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 font-sans text-text">Product</h4>
+                <ul class="space-y-2 text-sm text-textSecondary">
+                    <li>How It Works</li>
+                    <li>Features</li>
+                    <li>Pricing</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 font-sans text-text">Company</h4>
+                <ul class="space-y-2 text-sm text-textSecondary">
+                    <li>About Us</li>
+                    <li>Contact</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 font-sans text-text">Support</h4>
+                <ul class="space-y-2 text-sm text-textSecondary">
+                    <li>Help Center</li>
+                    <li>System Status</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-8 pt-8 border-t border-[#CFC7BB] text-center text-sm text-textSecondary">
+            &copy; 2025 Treasa Kin Holdings Inc. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+
+</html>

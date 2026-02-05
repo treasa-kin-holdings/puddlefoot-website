@@ -1,0 +1,459 @@
+{
+    "common": {
+        "get_app": "Get the App",
+        "learn_more": "Learn More",
+        "language_selector": "Language",
+        "logo_alt": "Puddlefoot gardening companion logo",
+        "copyright": "© {year} Puddlefoot. All rights reserved.",
+        "footer": {
+            "brand_description": "Your friendly AI gardening companion. Helping you grow joy, one plant at a time.",
+            "privacy": "Privacy Policy",
+            "terms": "Terms & Conditions",
+            "ai_data": "AI & Data Transparency",
+            "accessibility": "Accessibility Statement",
+            "press": "Press Kit",
+            "product": "Product",
+            "company": "Company",
+            "support": "Support",
+            "legal": "Legal",
+            "aiTerms": "AI Features – Additional Terms"
+        }
+    },
+    "nav": {
+        "home": "Home",
+        "how_it_helps": "How Puddlefoot Helps",
+        "library": "Garden Library",
+        "pricing": "Pricing",
+        "support": "Support",
+        "about": "About",
+        "contact": "Contact"
+    },
+    "home": {
+        "hero": {
+            "title": "Your Friendly AI Gardening Companion",
+            "subtitle": "Puddlefoot helps you grow a thriving garden with personalized advice, seasonal tips, and a friendly waddle.",
+            "cta_primary": "Get the App",
+            "cta_secondary": "See How It Works"
+        },
+        "features": {
+            "plant_id": "Plant ID",
+            "care": "Plant Care",
+            "diagnose": "Diagnose",
+            "seasonal": "Seasonal",
+            "pet_safe": "Pet Safe"
+        },
+        "seasonal": {
+            "title": "Your Garden This Season",
+            "subtitle": "Whether you're entering the bloom of summer or the cozy rest of winter, Puddlefoot adapts advice to your specific hemisphere and local climate.",
+            "current_focus_title": "Current Focus",
+            "current_focus_body": "Check your soil moisture and prepare for the coming temperature changes. It's a great time to organize your tools.",
+            "tip_title": "Puddlefoot's Tip",
+            "tip_body": "\"Don't forget to water yourself, too!\" - Puddlefoot takes care of you while you take care of your plants."
+        }
+    },
+    "pages": {
+        "how_it_helps": {
+            "title": "How Puddlefoot Helps",
+            "intro": "Gardening can be tricky. Puddlefoot makes it simple.",
+            "placeholder_content": "Detailed breakdown of features would go here, utilizing shared components and further dictionary entries for \"Plant ID\", \"Care Reminders\", etc."
+        },
+        "library": {
+            "title": "Garden Library",
+            "intro": "Explore our collection of evergreen gardening wisdom.",
+            "topic_basics": "Beginner Basics",
+            "topic_seasonal": "Seasonal Care",
+            "topic_pests": "Pest Control",
+            "read_guide_prefix": "Read our guide on"
+        },
+        "pricing": {
+            "title": "Simple Pricing",
+            "intro": "Start for free, upgrade for more plant slots.",
+            "tier_free_name": "Free",
+            "tier_free_price": "$0",
+            "tier_free_period": "Forever free",
+            "feature_5_plants": "5 Plants",
+            "feature_basic_care": "Basic Care Reminders",
+            "feature_community": "Community Access",
+            "tier_paid_name": "Premium",
+            "tier_paid_price": "See App store for current pricing",
+            "tier_paid_period": "",
+            "most_popular": "Most Popular",
+            "feature_unlimited_plants": "Unlimited Plants",
+            "feature_advanced_diagnosis": "Advanced Diagnosis",
+            "feature_weather_alerts": "Weather Alerts"
+        },
+        "support": {
+            "title": "Support Center",
+            "intro": "Here to help you get back to gardening.",
+            "faq_password_q": "How do I reset my password?",
+            "faq_password_a": "Since Puddlefoot doesn't require user accounts for basic features, you might not have one! If you signed up for premium, check your email for a magic link.",
+            "faq_data_q": "Where is my data stored?",
+            "faq_data_a": "All your garden data stays on your device by default. We believe in privacy first."
+        },
+        "about": {
+            "title": "About Puddlefoot",
+            "intro": "We believe everyone deserves a green thumb.",
+            "story_body": "Puddlefoot was born from a simple idea: gardening should be a joy, not a chore. We wanted to create a companion that feels like a knowledgeable friend—one who doesn't judge when you overwater your succulents.",
+            "mission_title": "Our Mission",
+            "mission_body": "To make gardening accessible to everyone, everywhere. No matter your hemisphere, climate, or experience level."
+        },
+        "contact": {
+            "title": "Contact Us",
+            "intro": "We'd love to hear from you.",
+            "form_name": "Name",
+            "form_email": "Email",
+            "form_message": "Message",
+            "form_submit": "Send Message"
+        }
+    },
+    "privacy": {
+        "metaTitle": "Privacy Policy | Puddlefoot",
+        "metaDescription": "Privacy Policy for the Puddlefoot mobile application operated by Treasa Kin Holdings Inc.",
+        "title": "Privacy Policy",
+        "lastUpdatedLabel": "Last Updated",
+        "lastUpdatedDate": "2025-12-21",
+        "intro": [
+            "Treasa Kin Holdings Inc. (\"Treasa Kin,\" \"we,\" \"us,\" or \"our\") operates the Puddlefoot mobile application and related services (the \"Services\").",
+            "This Privacy Policy explains how we collect, use, store, and protect information when you use Puddlefoot. It is intended to comply with applicable privacy laws globally, including GDPR (EU/UK), PIPEDA (Canada), CCPA/CPRA (California), and similar regulations."
+        ],
+        "sections": [
+            {
+                "heading": "Information We Collect",
+                "paragraphs": [],
+                "bullets": []
+            },
+            {
+                "heading": "Information You Provide",
+                "paragraphs": [],
+                "bullets": [
+                    "Name and email address",
+                    "Account details",
+                    "Content you submit (text, images, audio, video)",
+                    "Communications with us"
+                ]
+            },
+            {
+                "heading": "Automatically Collected Information",
+                "paragraphs": [],
+                "bullets": [
+                    "Device type, operating system, and app version",
+                    "App usage and interaction data",
+                    "Crash logs and diagnostics"
+                ]
+            },
+            {
+                "heading": "Location & Regional Context Information",
+                "paragraphs": [
+                    "Puddlefoot does not collect precise location data such as GPS coordinates or continuous location tracking.",
+                    "We may infer general region or country-level information (for example, based on IP address, device settings, or timezone) at the time of onboarding or interaction in order to provide appropriate contextual information, such as regional gardening guidance or seasonal relevance.",
+                    "This information is approximate only, is used solely for app functionality and contextualization, is not used for advertising or tracking, and is not continuously monitored."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "AI-Related Inputs",
+                "paragraphs": [],
+                "bullets": [
+                    "Prompts, queries, uploads, and contextual data required to generate AI responses"
+                ]
+            },
+            {
+                "heading": "How We Use Information",
+                "paragraphs": [],
+                "bullets": [
+                    "Provide and operate the Services",
+                    "Generate AI-powered responses",
+                    "Improve safety, quality, and performance",
+                    "Provide customer support",
+                    "Meet legal obligations"
+                ]
+            },
+            {
+                "heading": "AI Processing Disclosure",
+                "paragraphs": [
+                    "AI outputs are generated automatically and may be inaccurate or incomplete.",
+                    "AI outputs are informational and educational only.",
+                    "Human review may occur for safety, quality, and compliance."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Data Sharing",
+                "paragraphs": [
+                    "We may share data with the following categories of recipients:"
+                ],
+                "bullets": [
+                    "Cloud hosting providers",
+                    "AI infrastructure providers",
+                    "Analytics and diagnostics services",
+                    "Payment processors",
+                    "Legal authorities when required"
+                ]
+            },
+            {
+                "heading": "International Transfers",
+                "paragraphs": [
+                    "Data may be processed outside your country of residence using appropriate safeguards."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Data Retention",
+                "paragraphs": [
+                    "Data is retained only as long as necessary for service delivery and legal compliance."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Your Rights",
+                "paragraphs": [
+                    "Depending on your jurisdiction, you may request access, correction, deletion, or restriction of your data."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Children’s Privacy",
+                "paragraphs": [
+                    "Puddlefoot may be used by children only with parental consent where required. We do not knowingly collect children’s data without authorization."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Security",
+                "paragraphs": [
+                    "We use reasonable administrative, technical, and organizational safeguards to protect information."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Updates",
+                "paragraphs": [
+                    "Continued use of the Services constitutes acceptance of updates to this Privacy Policy."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Contact",
+                "paragraphs": [
+                    "Treasa Kin Holdings Inc.",
+                    "Canada",
+                    "Email: treasakinholdings@gmail.com"
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Governing Language",
+                "paragraphs": [
+                    "This Privacy Policy may be made available in multiple languages for convenience. In the event of any inconsistency or conflict between the English version and any translated version, the English version shall prevail."
+                ],
+                "bullets": []
+            }
+        ]
+    },
+    "terms": {
+        "metaTitle": "Terms & Conditions | Puddlefoot",
+        "metaDescription": "Terms & Conditions for the Puddlefoot app operated by Treasa Kin Holdings Inc.",
+        "title": "Terms & Conditions",
+        "lastUpdatedLabel": "Last Updated",
+        "lastUpdatedDate": "2025-12-21",
+        "intro": [
+            "These Terms & Conditions (\"Terms\") govern your use of the Puddlefoot application and related services (the \"Services\") operated by Treasa Kin Holdings Inc. (\"Treasa Kin,\" \"we,\" \"us,\" or \"our\").",
+            "By accessing or using the Services, you agree to be bound by these Terms."
+        ],
+        "sections": [
+            {
+                "heading": "Acceptance of Terms",
+                "paragraphs": [
+                    "By using the Services, you confirm that you have read, understood, and agree to these Terms."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Use of the Services",
+                "paragraphs": [
+                    "You agree to use the Services only for lawful purposes and in accordance with these Terms."
+                ],
+                "bullets": [
+                    "You will not misuse, disrupt, or interfere with the Services",
+                    "You will not attempt to reverse engineer, exploit, or bypass safeguards",
+                    "You will comply with all applicable laws and regulations"
+                ]
+            },
+            {
+                "heading": "Regional Context",
+                "paragraphs": [
+                    "Certain features of the Services may adapt based on general regional or contextual information in order to provide relevant guidance. This does not involve precise location tracking or continuous monitoring."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "User Content",
+                "paragraphs": [
+                    "You retain ownership of any content you submit through the Services.",
+                    "You grant Treasa Kin Holdings Inc. a limited, worldwide, non-exclusive, royalty-free license to use, process, and display such content solely for the purpose of operating, improving, and supporting the Services."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Intellectual Property",
+                "paragraphs": [
+                    "All software, designs, trademarks, branding, characters (including Puddlefoot), and related intellectual property are owned by or licensed to Treasa Kin Holdings Inc."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Disclaimers",
+                "paragraphs": [
+                    "The Services are provided on an “as is” and “as available” basis.",
+                    "We make no warranties regarding accuracy, availability, reliability, or suitability of the Services."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Limitation of Liability",
+                "paragraphs": [
+                    "To the maximum extent permitted by law, Treasa Kin Holdings Inc. shall not be liable for any indirect, incidental, consequential, or special damages arising from use of the Services."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Termination",
+                "paragraphs": [
+                    "We may suspend or terminate access to the Services if these Terms are violated."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Governing Law",
+                "paragraphs": [
+                    "These Terms are governed by the laws applicable in your jurisdiction of residence, unless otherwise required by law."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Changes to These Terms",
+                "paragraphs": [
+                    "We may update these Terms from time to time. Continued use of the Services constitutes acceptance of the updated Terms."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Governing Language",
+                "paragraphs": [
+                    "These Terms & Conditions may be made available in multiple languages for convenience. In the event of any inconsistency or conflict between the English version and any translated version, the English version shall prevail."
+                ],
+                "bullets": []
+            }
+        ]
+    },
+    "aiTerms": {
+        "metaTitle": "AI Features – Additional Terms | Puddlefoot",
+        "metaDescription": "Additional terms that apply to Puddlefoot AI features, including limitations, prohibited uses, and user responsibilities.",
+        "title": "AI Features – Additional Terms",
+        "lastUpdatedLabel": "Last Updated",
+        "lastUpdatedDate": "2026-01-08",
+        "intro": [
+            "These Additional Terms apply to the AI features of Puddlefoot (the \"AI Features\").",
+            "By using the AI Features, you agree to these Additional Terms in addition to the main Terms & Conditions."
+        ],
+        "sections": [
+            {
+                "heading": "AI Outputs",
+                "paragraphs": [
+                    "AI outputs are generated automatically.",
+                    "Outputs may be inaccurate or misleading.",
+                    "Outputs do not represent human or professional judgment."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "No Professional Advice",
+                "paragraphs": [
+                    "Puddlefoot does not provide medical, legal, financial, or safety-critical advice."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "User Responsibility",
+                "paragraphs": [
+                    "Users are responsible for how outputs are used and interpreted."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Prohibited Uses",
+                "paragraphs": [
+                    "AI may not be used to harm, deceive, harass, or violate laws."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "AI Training",
+                "paragraphs": [
+                    "User inputs are not used to train public AI models unless explicitly stated."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Report Issues",
+                "paragraphs": [
+                    "If you believe an AI output is unsafe, incorrect, or inappropriate, please report it to: treasakinholdings@gmail.com"
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Governing Language",
+                "paragraphs": [
+                    "These Additional Terms may be made available in multiple languages for convenience. In the event of any inconsistency or conflict between the English version and any translated version, the English version shall prevail."
+                ],
+                "bullets": []
+            }
+        ]
+    },
+    "accessibility": {
+        "metaTitle": "Accessibility Statement | Puddlefoot",
+        "metaDescription": "Accessibility statement for the Puddlefoot website and digital experiences.",
+        "title": "Accessibility Statement",
+        "intro": [
+            "Puddlefoot is committed to making our website and digital experiences as accessible and usable as possible for everyone, including people with disabilities.",
+            "We believe gardening should be welcoming, calming, and inclusive — and that principle extends to how people access information about Puddlefoot online."
+        ],
+        "sections": [
+            {
+                "heading": "Our Approach to Accessibility",
+                "paragraphs": [
+                    "We aim to design and maintain this website with accessibility in mind."
+                ],
+                "bullets": [
+                    "Clear, readable text and sufficient color contrast",
+                    "Logical page structure and consistent navigation",
+                    "Keyboard-accessible navigation where possible",
+                    "Compatibility with modern screen readers and assistive technologies"
+                ]
+            },
+            {
+                "heading": "Ongoing Improvement",
+                "paragraphs": [
+                    "Accessibility is an ongoing effort. As Puddlefoot evolves, we continue to review and improve our website to better support a wide range of users, devices, and assistive technologies.",
+                    "Because technology and user needs change over time, some areas of the site may not yet meet every accessibility expectation. We view accessibility as a journey, not a one-time task."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Need Help or Found an Issue?",
+                "paragraphs": [
+                    "If you experience difficulty accessing any part of this website, or if you have suggestions on how we can improve accessibility, we’d genuinely like to hear from you.",
+                    "Please contact us at treasakinholdings@gmail.com and we’ll do our best to respond and help."
+                ],
+                "bullets": []
+            },
+            {
+                "heading": "Governing Language",
+                "paragraphs": [
+                    "This Accessibility Statement may be made available in multiple languages for convenience. In the event of any inconsistency or conflict between the English version and any translated version, the English version shall prevail."
+                ],
+                "bullets": []
+            }
+        ]
+    }
+}

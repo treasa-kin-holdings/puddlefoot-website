@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 33 26% 93%;
+    /* #F2EDE7 */
+    --foreground: 30 11% 21%;
+    /* #3B352F */
+    --card: 36 29% 75%;
+    /* #D3C3AB */
+
+    --radius: 0.75rem;
+    /* More rounded for cozy feel */
+  }
+
+  body {
+    @apply bg-background text-text;
+  }
+}
